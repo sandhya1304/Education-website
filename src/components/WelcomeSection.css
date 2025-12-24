@@ -1,0 +1,121 @@
+.welcome-section {
+    padding: 100px 0;
+    background-color: #ffffff; 
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+}
+
+.welcome-unified-card {
+    max-width: 1100px;
+    width: 90%;
+    background-color: rgba(236, 217, 236, 0.6); 
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding: 60px 40px;
+}
+
+.welcome-image-wrapper {
+    flex: 1;
+    position: relative;
+    margin-left: -80px; 
+}
+
+.welcome-main-photo {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.welcome-content-wrapper {
+    flex: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 40px;
+}
+
+.welcome-text-body {
+    flex: 1.5;
+}
+
+.welcome-title {
+    font-size: 32px;
+    color: #061952;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.highlight-orange {
+    color: #ff8a71;
+}
+
+.welcome-paragraph {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 480px;
+}
+
+.experience-badge {
+    flex: 0.5;
+    text-align: left;
+    padding-left: 20px;
+}
+
+.exp-number {
+    font-size: 48px;
+    font-weight: 800;
+    color: #1bbc9b;
+    display: flex;
+    align-items: baseline;
+    line-height: 1;
+}
+
+.exp-unit {
+    font-size: 18px;
+    margin-left: 5px;
+}
+
+.exp-label {
+    color: #061952;
+    font-weight: 800;
+    font-size: 11px;
+    letter-spacing: 1px;
+    margin: 8px 0;
+}
+
+.guide-link {
+    color: #999;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+@media (max-width: 992px) {
+    .welcome-unified-card {
+        flex-direction: column;
+        padding: 40px 20px;
+        margin-top: 50px;
+    }
+    .welcome-image-wrapper {
+        margin-left: 0;
+        margin-top: -80px; 
+        margin-bottom: 30px;
+    }
+    .welcome-content-wrapper {
+        flex-direction: column;
+        padding-left: 0;
+        text-align: center;
+    }
+    .experience-badge {
+        padding-left: 0;
+        margin-top: 30px;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+    }
+}
